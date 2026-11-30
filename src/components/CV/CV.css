@@ -1,0 +1,288 @@
+/* ==========================================================================
+   SECTION 04 : CURRICULUM VITAE
+   ========================================================================== */
+.cv-section {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 5rem 1.5rem;
+}
+
+.cv-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.cv-mode-switch {
+  display: inline-flex;
+  background: #edf2ef;
+  padding: 4px;
+  border-radius: 999px;
+  border: 1px solid #dbe4df;
+}
+
+.cv-mode-btn {
+  border: none;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.45rem 0.95rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.cv-mode-btn.active {
+  background: var(--surface);
+  color: var(--teal);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: 999px;
+  background: #00704a;
+  color: #ffffff;
+  font-size: 0.84rem;
+  font-weight: 700;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.cv-download-btn:hover {
+  background: #00583a;
+  transform: translateY(-2px);
+}
+
+/* Aperçu PDF intégré */
+.cv-pdf-frame-wrap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  margin-top: 1.5rem;
+}
+
+.cv-pdf-iframe {
+  width: 100%;
+  height: 760px;
+  border: none;
+  display: block;
+}
+
+.cv-pdf-fallback {
+  padding: 0.9rem 1.25rem;
+  border-top: 1px solid var(--border);
+  text-align: right;
+  background: #fafcfb;
+}
+
+.cv-open-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #00704a;
+}
+
+/* Feuille CV structurée */
+.cv-sheet {
+  background: var(--surface);
+  border: 1px solid #e2e9e5;
+  border-radius: 18px;
+  padding: 2.4rem 2.6rem;
+  box-shadow: 0 18px 45px rgba(16, 27, 24, 0.06);
+  margin-top: 1.5rem;
+}
+
+.cv-sheet-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #00704a;
+  margin-bottom: 1.75rem;
+}
+
+.cv-name {
+  font-size: clamp(1.55rem, 2.8vw, 2rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--text-primary);
+}
+
+.cv-headline {
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: #00704a;
+  margin: 0.25rem 0 0.4rem;
+}
+
+.cv-meta-line {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+}
+
+.cv-meta-line a {
+  color: #00704a;
+  font-weight: 600;
+}
+
+.cv-pfe-badge {
+  background: #eaf7f1;
+  border: 1px solid #c6e6d6;
+  color: #00583a;
+  padding: 0.7rem 1rem;
+  border-radius: 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.cv-pfe-badge span {
+  font-weight: 500;
+  font-size: 0.78rem;
+  color: #2f5c4a;
+}
+
+.cv-block {
+  margin-bottom: 1.65rem;
+}
+
+.cv-block:last-child {
+  margin-bottom: 0;
+}
+
+.cv-block-title {
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #00704a;
+  border-bottom: 1px solid #e6ece9;
+  padding-bottom: 0.45rem;
+  margin-bottom: 0.9rem;
+}
+
+.cv-profile-text {
+  font-size: 0.92rem;
+  line-height: 1.68;
+  color: var(--text-secondary);
+}
+
+.cv-two-cols {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 2.2rem;
+  align-items: start;
+}
+
+.cv-item {
+  margin-bottom: 1.15rem;
+}
+
+.cv-item:last-child {
+  margin-bottom: 0;
+}
+
+.cv-item-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.cv-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: #00704a;
+  white-space: nowrap;
+}
+
+.cv-org {
+  font-size: 0.82rem;
+  font-style: italic;
+  color: var(--text-muted);
+  margin: 0.15rem 0 0.45rem;
+}
+
+.cv-list {
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.cv-tech-list {
+  display: grid;
+  gap: 0.7rem;
+}
+
+.cv-tech-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px dashed #e6ece9;
+}
+
+.cv-tech-row:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.cv-tech-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cv-tech-val {
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.cv-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.cv-pill {
+  font-size: 0.76rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+  background: #f2f6f4;
+  color: #2f3d37;
+  border: 1px solid #dfe8e3;
+}
+
+@media (max-width: 900px) {
+  .cv-two-cols {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .cv-sheet {
+    padding: 1.5rem 1.2rem;
+  }
+  .cv-pdf-iframe {
+    height: 520px;
+  }
+}

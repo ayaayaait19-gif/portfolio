@@ -1,11 +1,50 @@
+import { useEffect, useState } from "react";
 import heroIllus from "../../assets/hero_illus.jpg";
 
+const TYPED_PHRASES = [
+  "Développeuse Full Stack",
+  "Créatrice d'applications web",
+  "Passionnée d'IA & Code",
+];
+
 function Hero() {
+  const [phraseIndex, setPhraseIndex] = useState(0);
+  const [charIndex, setCharIndex] = useState(0);
+  const [isDeleting, setIsDeleting] = useState(false);
+
+  useEffect(() => {
+    const currentPhrase = TYPED_PHRASES[phraseIndex];
+    let delay = isDeleting ? 45 : 85;
+
+    if (!isDeleting && charIndex === currentPhrase.length) {
+      delay = 1700;
+    } else if (isDeleting && charIndex === 0) {
+      delay = 350;
+    }
+
+    const timer = setTimeout(() => {
+      if (!isDeleting && charIndex === currentPhrase.length) {
+        setIsDeleting(true);
+      } else if (isDeleting && charIndex === 0) {
+        setIsDeleting(false);
+        setPhraseIndex((prev) => (prev + 1) % TYPED_PHRASES.length);
+      } else {
+        setCharIndex((prev) => prev + (isDeleting ? -1 : 1));
+      }
+    }, delay);
+
+    return () => clearTimeout(timer);
+  }, [charIndex, isDeleting, phraseIndex]);
+
+  const typedText = TYPED_PHRASES[phraseIndex].substring(0, charIndex);
+
   return (
     <section className="hero" id="accueil">
       <div className="hero-container">
         {/* Colonne gauche */}
         <div className="hero-left" id="about">
+          <p className="handwritten-note">Créer des solutions web utiles.</p>
+
           <p className="hero-intro">
             Bonjour, je suis <span className="hero-intro-dash">──</span>
           </p>
@@ -14,7 +53,10 @@ function Hero() {
             <span className="hero-name">
               AYA<span className="dot">.</span>
             </span>
-            <span className="hero-role">Full Stack Developer</span>
+            <span className="hero-role typing-wrapper">
+              <span id="typed-text">{typedText}</span>
+              <span className="typing-cursor">|</span>
+            </span>
           </h1>
 
           <p className="hero-desc">

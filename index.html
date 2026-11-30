@@ -1,12 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vite-project</title>
+    <meta
+      name="description"
+      content="Portfolio d'Aya Ait Elhadj — Développeuse Web Full Stack & IA (React, Node.js, Python/Flask). À la recherche d'un stage PFE de 3 mois."
+    />
+    <title>AYA. — Développeuse Full Stack &amp; IA | Portfolio</title>
+
+    <!-- Tailwind CSS avec support Dark Mode par classe -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+      };
+    </script>
+
+    <!-- Polices Google Fonts : Inter & Caveat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
   </head>
-  <body>
+  <body class="bg-[#f8faf9] text-slate-900 dark:bg-[#090e16] dark:text-slate-100 antialiased transition-colors duration-300 selection:bg-[#00704a] selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>

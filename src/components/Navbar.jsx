@@ -11,7 +11,7 @@ function Navbar() {
         <a href="#competences" className="nav-link">Compétences</a>
         <a href="#projets" className="nav-link">Projets</a>
         <a href="#experience" className="nav-link">Expérience</a>
-        <a href="/cv.pdf" target="_blank" rel="noreferrer" className="nav-link">CV</a>
+        <a href="#cv" className="nav-link">CV</a>
       </div>
 
       <a href="#contact" className="nav-cta">
